@@ -1,7 +1,7 @@
 # Debugbar
 
 <!-- crenspire:header -->
-[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-debugbar.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-debugbar) ![Laravel Go 0.3](https://img.shields.io/badge/Laravel%20Go-0.3-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-debugbar.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-debugbar) ![Laravel Go 0.4](https://img.shields.io/badge/Laravel%20Go-0.4-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Rust: [crenspire/laravel-rust-debugbar](https://github.com/crenspire/laravel-rust-debugbar).
 
@@ -48,7 +48,7 @@ The bar itself shows the request's duration, its query count and time, and the h
 The toolbar is built with plain JavaScript in a shadow root, styled like shadcn/ui in light and dark mode, so it never clashes with your page's CSS.
 
 > [!WARNING]
-> Debugbar targets Laravel Go 0.3, which is a beta. It may break with framework releases until Laravel Go reaches 1.0.
+> Debugbar targets Laravel Go 0.4, which is a beta. It may break with framework releases until Laravel Go reaches 1.0.
 
 > [!CAUTION]
 > The toolbar shows queries, the session, headers, and the logged-in user. It is on by default only while `APP_DEBUG` is `true` and `APP_ENV` isn't `production`. Never turn it on where strangers can reach your application.
@@ -232,7 +232,7 @@ Run the package's own tests with `go mod tidy && go test ./...`.
 <a name="limitations"></a>
 ## Limitations
 
-Laravel Go 0.3 doesn't let a package see everything, so the debugbar doesn't show:
+Laravel Go 0.4 doesn't let a package see everything, so the debugbar doesn't show:
 
 - **Query bindings.** Laravel leaves bound values out of its query log line on purpose.
 - **Rendered views** and **gate checks**, which the framework doesn't log.
